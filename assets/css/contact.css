@@ -1,0 +1,208 @@
+/*
+File: assets/css/contact.css
+Purpose: Contact section layout, info cards, form styling, and success state.
+Sections: Contact layout, info items, map, form, validation, success state
+*/
+
+.contact-section {
+  background-color: var(--bpss-light-gray);
+  padding: var(--section-py) 0;
+  border-top: 1px solid var(--bpss-border);
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: var(--bpss-white);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-xs);
+  border: 1px solid var(--bpss-border);
+}
+
+.contact-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.contact-item strong {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--bpss-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.contact-item a,
+.contact-item span {
+  font-size: 15px;
+  color: var(--bpss-text-dark);
+  font-weight: 500;
+}
+
+.contact-item a {
+  color: var(--bpss-green);
+  transition: color var(--transition-fast);
+}
+
+.contact-item a:hover {
+  color: var(--bpss-green-light);
+}
+
+.map-container {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--bpss-border);
+}
+
+.map-container iframe {
+  display: block;
+}
+
+.contact-form-wrapper {
+  background: var(--bpss-white);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--bpss-border);
+}
+
+.contact-form-wrapper .form-label {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--bpss-text-body);
+  margin-bottom: 6px;
+}
+
+.contact-form-wrapper .form-control,
+.contact-form-wrapper .form-select {
+  background-color: var(--bpss-off-white);
+  border: 1.5px solid var(--bpss-border);
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  color: var(--bpss-text-dark);
+  padding: 10px 14px;
+  transition: all var(--transition-fast);
+  height: auto;
+  font-family: var(--font-body);
+}
+
+.contact-form-wrapper .form-control:focus,
+.contact-form-wrapper .form-select:focus {
+  background-color: var(--bpss-white);
+  border-color: var(--bpss-green);
+  box-shadow: 0 0 0 3px rgba(26,122,46,0.12);
+  color: var(--bpss-text-dark);
+}
+
+.contact-form-wrapper .form-control::placeholder {
+  color: var(--bpss-text-light);
+}
+
+.contact-form-wrapper .form-control.is-valid {
+  border-color: var(--bpss-green);
+  background-image: none;
+}
+
+.contact-form-wrapper .form-control.is-invalid {
+  border-color: #dc3545;
+  background-image: none;
+}
+
+.contact-form-wrapper .invalid-feedback {
+  color: #dc3545;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.contact-form-wrapper textarea.form-control {
+  min-height: 110px;
+  resize: vertical;
+}
+
+#submitBtn {
+  background-color: var(--bpss-green);
+  border-color: var(--bpss-green);
+  color: var(--bpss-white);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 16px;
+  border-radius: var(--radius-sm);
+  padding: 14px 24px;
+  transition: all var(--transition-base);
+  cursor: pointer;
+  letter-spacing: 0.3px;
+}
+
+#submitBtn:hover {
+  background-color: var(--bpss-green-light);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-green);
+}
+
+.form-privacy-note {
+  font-size: 12px;
+  color: var(--bpss-text-muted);
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+.form-privacy-note a {
+  color: var(--bpss-green);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.contact-success {
+  background: var(--bpss-white);
+  border-radius: var(--radius-lg);
+  padding: 48px 36px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--bpss-border);
+}
+
+.success-icon {
+  font-size: 56px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.contact-success h3 {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--bpss-green);
+  margin-bottom: 12px;
+}
+
+.contact-success p {
+  color: var(--bpss-text-muted);
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+.contact-success a {
+  color: var(--bpss-green);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .contact-form-wrapper {
+    padding: 24px 20px;
+  }
+}
